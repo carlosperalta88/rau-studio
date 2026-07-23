@@ -1,6 +1,6 @@
 [workspace]
 members = [
-  "crates/aifficator-core",
+  "crates/aifficator-core", "research/iroh-p2p-test",
   "src-tauri"
 ]
 resolver = "2"
